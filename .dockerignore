@@ -1,0 +1,13 @@
+# Environments
+.venv
+env/
+venv/
+ENV/
+env.bak/
+venv.bak/
+# Secrets and local data (never bake these into the image)
+.env
+*.db
+__pycache__/
+.git
+.github
